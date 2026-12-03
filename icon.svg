@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Weather Alert Now">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123653"/>
+      <stop offset="1" stop-color="#07131f"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <circle cx="96" cy="96" r="65" fill="none" stroke="#38bdf8" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M96 30 L105 76 L139 46 L119 86 L163 96 L119 106 L139 146 L105 116 L96 162 L87 116 L53 146 L73 106 L29 96 L73 86 L53 46 L87 76 Z"
+        fill="url(#blue)" stroke="#bae6fd" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="96" cy="96" r="13" fill="#f8fafc"/>
+  <path d="M54 151 C66 143 78 143 90 151" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M102 151 C114 143 126 143 138 151" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+</svg>
